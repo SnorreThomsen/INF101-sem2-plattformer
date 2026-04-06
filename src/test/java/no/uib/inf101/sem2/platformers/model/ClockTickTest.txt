@@ -1,0 +1,3 @@
+Observer at lavaen faller og at fienden beveger seg 
+Stå under en fallende lavadråpe og sjekk at du dør når den treffer deg
+Stå i veien til en fiende og sjekk at du dør når den treffer deg
